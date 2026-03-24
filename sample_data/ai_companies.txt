@@ -1,0 +1,23 @@
+OpenAI was founded in December 2015 by Sam Altman, Greg Brockman, Elon Musk, Ilya Sutskever, Wojciech Zaremba, and John Schulman. The organization was established as a non-profit artificial intelligence research company based in San Francisco, California.
+
+Sam Altman serves as the CEO of OpenAI and has been instrumental in guiding the company's strategic direction. Greg Brockman, a co-founder, previously served as CTO and has played a key role in building OpenAI's technical infrastructure. Ilya Sutskever, another co-founder, served as Chief Scientist and contributed significantly to the development of deep learning systems at OpenAI.
+
+OpenAI developed GPT-3, a large language model released in 2020 that demonstrated remarkable natural language understanding and generation capabilities. GPT-3 was trained on a massive dataset from the internet and contains 175 billion parameters. The model was made available through an API that allowed developers to build applications on top of it.
+
+In 2022, OpenAI released ChatGPT, a conversational AI system built on top of GPT-3.5 and later GPT-4. ChatGPT gained over 100 million users within two months of launch, making it one of the fastest-growing applications in history. The system uses reinforcement learning from human feedback (RLHF) to align responses with human preferences.
+
+GPT-4 was released in March 2023 and represents a significant improvement over its predecessors. GPT-4 is a multimodal model capable of processing both text and images. OpenAI reported that GPT-4 passes the bar exam at the 90th percentile and performs at human-level on various professional benchmarks.
+
+Microsoft has been a major investor in OpenAI, committing $13 billion in total investment. Microsoft integrated OpenAI technology into its products including Bing search engine, Microsoft Office suite, and Azure cloud platform. The partnership between Microsoft and OpenAI has been described as one of the most significant collaborations in the technology industry.
+
+OpenAI also developed DALL-E, an AI system that generates images from text descriptions. DALL-E 2 was released in 2022 and DALL-E 3 followed in 2023, with significant improvements in image quality and accuracy of following text prompts. DALL-E 3 was integrated directly into ChatGPT.
+
+Anthropic is a competing AI safety company founded in 2021 by former OpenAI employees including Dario Amodei and Daniela Amodei. Anthropic developed Claude, a large language model focused on safety and helpfulness. Claude was trained using a technique called Constitutional AI, which helps align the model with human values.
+
+Google DeepMind is another major player in the AI industry. DeepMind was originally founded in London in 2010 and acquired by Google in 2014. DeepMind developed AlphaGo, the first AI system to defeat a professional Go player, and AlphaFold, which solved the protein folding problem. Google merged DeepMind with its Google Brain division in 2023 to form Google DeepMind.
+
+Meta AI, the artificial intelligence research division of Meta Platforms, developed LLaMA (Large Language Model Meta AI), an open-source large language model. LLaMA was released in 2023 and made available to researchers. Meta also developed LLaMA 2 and LLaMA 3, which were released publicly and allowed commercial use. Yann LeCun serves as Chief AI Scientist at Meta and has been vocal about his views on the future of AI development.
+
+The AI industry has seen rapid growth with significant venture capital investment. Companies like Cohere, Mistral AI, and AI21 Labs have emerged as notable players in the large language model space. The development of foundation models has created a new paradigm in software development where AI capabilities can be accessed through APIs.
+
+Nvidia has become a critical supplier to the AI industry, providing the GPUs necessary for training large models. The H100 chip from Nvidia has been in extremely high demand from AI companies and cloud providers. Nvidia CEO Jensen Huang has described the current moment as a new industrial revolution driven by AI.
